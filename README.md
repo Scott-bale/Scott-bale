@@ -15,7 +15,7 @@
 
 ### 🚀 About Me
 
-I am a Senior Software & AI/ML Engineer with over **9+ years of experience** bridging the gap between **robust backend architecture** and **applied artificial intelligence**. Based in Vancouver, Washington, I specialize in taking complex machine learning models and distributed microservices from concept to high-availability production environments.
+I am a Senior Software & AI/ML Engineer with years of experience bridging the gap between **robust backend architecture** and **applied artificial intelligence**. Based in Vancouver, Washington, I specialize in taking complex machine learning models and distributed microservices from concept to high-availability production environments.
 
 * 🔭 **Currently:** Leading AI/ML and scalable backend engineering initiatives at **WaveAccess**, powering platforms serving 100K+ monthly active users and 20K+ daily real-time inference requests.
 * 🧠 **Core Focus:** Distributed Systems, Microservices Architecture, Real-Time Inference, NLP, Computer Vision, and Cloud-Native DevOps.
